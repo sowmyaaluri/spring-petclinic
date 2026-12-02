@@ -5,5 +5,5 @@ WORKDIR /APP
 FROM eclipse-temurin:21-jre-alpine AS runtime
 COPY --from=build /APP/target/*.jar devops/dev.jar
 WORKDIR /devops
-EXPOSE 8083
+EXPOSE 8080
 CMD ["java" , "-jar" , "dev.jar"]
